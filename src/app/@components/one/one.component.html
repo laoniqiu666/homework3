@@ -1,0 +1,22 @@
+<div class="card">
+<div class="card-both">
+  <div class="card-left">
+  <h2>welcome!<br>
+  Please start the survey!</h2>
+  </div>
+<div class="card-right">
+
+<div class="right-inner">
+<H2>Contact</H2>
+<!-- <form (ngSubmit)="submit()"> -->
+  <form>
+ <input type="text"   placeholder="Name" required>
+ <input type="text"  [(ngModel)]="email" name="email" placeholder="Email(*必填)" required>
+ <input type="text"   placeholder="Phone" required>
+ <input type="text"   placeholder="City" required>
+<button type="submit" (click)="submit()">SUBMIT</button>
+</form>
+</div>
+</div>
+</div>
+</div>

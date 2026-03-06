@@ -1,0 +1,65 @@
+.styled-table{
+  margin: 80px auto;
+  border-collapse: collapse;
+  min-width:600px;
+  background: rgba(255,255,255,0.95);
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.styled-table thead{
+  background: linear-gradient(135deg,#00c6ff,#0072ff);
+  color:white;
+  text-align:center;
+}
+
+.styled-table th, .styled-table td{
+  padding:12px 15px;
+  border-radius:2px;
+}
+
+.styled-table tbody tr:nth-of-type(even){
+  background-color: #f3f3f3;
+}
+
+.styled-table tbody tr:hover{
+  background-color: #e0f7ff;
+}
+
+.search-box{
+  width: 400px;
+  margin: 100px auto 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.search-box input{
+     flex:1;
+     padding:10px;
+     border:1px solid #ccc;
+     border-radius:5px;
+     outline: 0;
+
+ }
+
+.search-box button{
+    padding:10px 15px;
+    border:none;
+    background:#00b4cf;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+  }
+
+ .search-box button:hover{
+   background:#00c6ff;
+ }
+
+
+ caption {
+    font-size: 1.2rem;
+    font-weight: bold;
+   text-align: center;
+   margin-bottom: 1rem;
+}
